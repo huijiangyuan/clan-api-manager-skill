@@ -1,10 +1,10 @@
 # clan-api-manager
 
-用于通过 `clan-app` 后端 API 管理族谱数据的 Codex Skill，不走 `dev-login`，不直连数据库。
+用于通过 `clan-app` 后端 API 管理族谱数据的 Agent Skill。
 
 ## 安装
 
-### 方式 1：直接克隆到 Codex skills 目录
+### 方式 1：直接克隆到 agent skills 目录（Codex为例）
 
 ```bash
 git clone https://github.com/huijiangyuan/clan-api-manager-skill.git ~/.codex/skills/clan-api-manager
@@ -16,6 +16,14 @@ git clone https://github.com/huijiangyuan/clan-api-manager-skill.git ~/.codex/sk
 
 ```text
 ~/.codex/skills/clan-api-manager
+```
+
+### 方式 3：让 agent 自动安装
+
+直接发发送安装命令给 agent：
+
+```text
+帮我安装这个skill https://github.com/huijiangyuan/clan-api-manager-skill
 ```
 
 ## 获取 API Key
